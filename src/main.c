@@ -78,7 +78,7 @@ void test5() {
 }
 
 void stressTest() {
-    printf("\n=== STRESS TEST: 50,000 allocations ===\n");
+    printf("\n=== STRESS TEST: 5,000,000 allocations ===\n");
     VM* vm = newVM();
     vm->stats.verbose = 0;  
 
@@ -98,7 +98,7 @@ void stressTest() {
     double totalTime = now_ms() - start;
 
     printf("\n--- STRESS TEST RESULTS ---\n");
-    printf("  Total allocations: 50,000\n");
+    printf("  Total allocations: 5,000,000\n");
     printf("  GC runs:           %d\n", vm->stats.gcRuns);
     printf("  Total freed:       %d\n", vm->stats.totalFreed);
     printf("  Objects alive:     %d\n", vm->numObjects);
