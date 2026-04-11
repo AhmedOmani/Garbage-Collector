@@ -1,8 +1,9 @@
 #pragma once
 
 #include "Object.h"
+#include "GCStats.h"
 
-#define STACK_SIZE 256
+#define STACK_SIZE 10000000
 
 typedef struct vm {
     Object* stack[STACK_SIZE];
@@ -10,6 +11,7 @@ typedef struct vm {
     int stackSize;
     int numObjects;
     int maxObjects;
+    GCStats stats;
 } VM;
 
 VM* newVM();
